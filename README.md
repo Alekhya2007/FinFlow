@@ -8,7 +8,8 @@ FinFlow — Smart Expense &amp; Budget Planner
 ---
 
 ## 🌐 Live Demo
-[Click here to view the live site](https://your-deployment-link.netlify.app)
+[Click here to view the live site](https://fin-flow-tau-nine.vercel.app/)
+
 
 ---
 
