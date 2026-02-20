@@ -60,7 +60,7 @@ For production scale this project would use:
 ## 🚀 Run Locally
 No installation needed. Just clone and open:
 
-git clone https://github.com/yourusername/finflow.git
+git clone https://github.com/Alekhya2007/FinFlow.git
 cd finflow
 open index.html
 
